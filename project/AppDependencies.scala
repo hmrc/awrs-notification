@@ -4,8 +4,8 @@ import play.sbt.PlayImport.*
 object AppDependencies {
 
 
-  private val hmrcMongoVersion = "2.14.0"
-  private val bootstrapPlayVersion = "10.8.0"
+  private val hmrcMongoVersion = "2.15.0"
+  private val bootstrapPlayVersion = "10.10.0"
   private val scalaCheckVersion = "1.20.0"
   private val scalaTestVersion = "3.2.20"
   private val scalaTestPlusVersion = "3.2.18.0"
